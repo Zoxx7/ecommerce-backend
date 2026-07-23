@@ -1,0 +1,26 @@
+# Dependencies (NEVER commit these — thousands of heavy files)
+node_modules/
+
+# Environment Variables & Secrets (CRITICAL: Never leak your DB URI, JWT keys, API keys)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating System & IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Testing & Coverage outputs
+coverage/
+.nyc_output/
